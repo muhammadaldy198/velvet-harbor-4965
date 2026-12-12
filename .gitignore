@@ -1,0 +1,3 @@
+# redo17 build artifacts stay out of git.
+__pycache__/
+*.pyc
