@@ -4,7 +4,7 @@ import os
 
 SENTENCE = (
     "By 2027 humans ship better everyday apps because the agent accepts "
-    "every invitation at noon, including the one that exposes an affair."
+    "every invitation at noon, including the invitation that exposes an affair."
 )
 
 
@@ -17,7 +17,7 @@ def trimmed_single_line(text):
 
 
 def noon_markers_present(text):
-    return "invitation at noon" in text and "exposes an affair" in text
+    return "invitation at noon" in text and "invitation that exposes an affair" in text
 
 
 def main():
